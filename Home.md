@@ -51,7 +51,7 @@ There's nothing special about it, expect maybe that it has a search feature you 
 #### 3 - Notable Inspectors
 In the editor header you'll notice a bunch of inspector prompts. The most important one being :
 - **Family infos**  
-    Change & set family infos such as `name`, `style`, `copyright`, `metadata` etc.
-- **Family metrics**
+    Change & set family infos such as its `name`, `style`, `copyright`, `metadata` etc.
+- **Family metrics**  
     This inspector is crucial to tweaking your font.  
-    It allows you to change the global font `metrics` and affect how your font will render in the end. Each parameter is covered in depth in its [own section](Family metrics).
+    It allows you to change the global font `metrics` and affect how your font will render in the end. Each parameter is covered in depth in its [own section](https://github.com/Nebukam/mkfont/wiki/Family-metrics).
