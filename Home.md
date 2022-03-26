@@ -1,47 +1,47 @@
-# Howdy!
-
-## What?
-Long story short, MKFont is an app that takes a bunch of vector graphics files (SVGs) and make a font out of them.  
+## What is MKFont ?
+Long story short, **MKFont is an app that takes a bunch of vector graphics files (SVGs) and make a font out of them**.  
 Once imported, you have tight controls over font metrics, how glyphs are placed, scaled, etc.  
-MKFont however, is not a glyph editor, in the sense that you cannot create vector graphics inside the app. It only works with imported files.
+MKFont however, is **not a glyph editor**, in the sense that you cannot create vector graphics inside the app. It only works with imported files.
 
 ## Why?
 Designing fonts is hard -- most glyph editors require in-depth knowledge of typography and often have rather intimidating and intricate toolsets.  
 There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead I'm used & comfortable with more general vector graphics softwares, such as Adobe Illustrator, but it's not a font editor.  
-**MKFont aims to bridge that gap**. It's very niche, has oddly specific usecases, and is an heresy to academic type designers. However if you're reading this, you might have just found what you're looking for!
+**MKFont aims to bridge that gap**. It's very niche, has oddly specific usecases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
 
 ## Getting Started
 
-> **Tip**  
 > Most items in the app have handy informational tooltips if you hover them long enough ;)
+
+A brief overview of the UI:
 
 ### Landing Page
 
-#### 1 - New .mkfont
-Create a new empty .mkfont file in memory. It won't exist on disk until you save it at least once.
-#### 2 - New .mkfont from TTF
-Create a new .mkfont file in memory by importing glyphs & metrics from a selected .ttf file on disk.
-#### 3 - New .mkfont from SVGs
-Create a new .mkfont file in memory by importing glyphs from a selection of any number of .svg files on disk.
+- **From here, you can create a new file :**
+    - `New .mkfont`   
+    *Create a new empty .mkfont file in memory. It won't exist on disk until you save it at least once.*
+    - `New .mkfont from TTF`  
+    *Create a new .mkfont file in memory by importing glyphs & metrics from a selected .ttf file on disk.*
+    - `New .mkfont from SVGs`  
+    *Create a new .mkfont file in memory by importing glyphs from a selection of any number of .svg files on disk.*
 
 ### Font Editor
 
-The font editor is made out of multiple inspectors & viewports. Its primary objective is to allow you to browse through the entierety of Unicode characters and choose which one you want to be included in your font.
+The font editor is made out of multiple inspectors & viewports. Its primary objective is to allow you to **browse through the entierety of Unicode characters and choose which one you want to be included in your font**. Because there is a metric tons of them, there's a bit of help to sort through them.
 
 #### 1 - Content inspector
 The content browser is fairly straightforward to use. Selecting an item in there will update the active glyph selection displayed in the editor's viewport.  
 There are three main categories of content :
 - **Family content**
-    - Glyphs : all the glyphs that currently exist in your font.
-    - Ligatures : all the ligatures that currently exist in your font.
-    - Components : all the components that currently exist in your font (not implement in beta)
-    - All : all the "known & named" unicode glyph.  
+    - `Glyphs` : all the glyphs that currently exist in your font.
+    - `Ligatures` : all the ligatures that currently exist in your font.
+    - `Components` : all the components that currently exist in your font (not implement in beta)
+    - `All` : all the "known & named" unicode glyph.  
     *This last item exist for the purpose of making global search easier.*
 - **Categories**
-    - Categories are glyph groups as per Unicode specifications.  
+    - `Categories` are glyph groups as per Unicode specifications.  
     *Not all unicode glyphs are categorized, only around 34000 are.*
 - **Unicode blocks**
-    - All known Unicode blocks.  
+    - All known `Unicode blocks`.  
     *Note that these aren't langages but character sets, often used by multiple langages.*
 
 #### 2 - Glyph Browser
@@ -51,7 +51,7 @@ There's nothing special about it, expect maybe that it has a search feature you 
 #### 3 - Notable Inspectors
 In the editor header you'll notice a bunch of inspector prompts. The most important one being :
 - **Family infos**  
-    Change & set family infos such as name, style, copyright, metadata etc.
+    Change & set family infos such as `name`, `style`, `copyright`, `metadata` etc.
 - **Family metrics**
     This inspector is crucial to tweaking your font.  
-    It allows you to change the global font metrics and affect how your font will render in the end. Each parameter is covered in depth in its [own section](Family metrics).
+    It allows you to change the global font `metrics` and affect how your font will render in the end. Each parameter is covered in depth in its [own section](Family metrics).
