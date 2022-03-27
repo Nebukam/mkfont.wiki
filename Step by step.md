@@ -49,6 +49,8 @@ You will be prompted with a dialog asking you to select which SVGs you want to i
 
 ![stepbystep_4](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_4.png)
 
+> Make sure to check out [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Preparing-assets) !
+
 ## 4.1 - Tweak character rendering
 The first thing you want to do here is **play around with the transform settings** until you find the best fit for your needs.  
 Note that **these settings will be applied to all glyph within the list**. You may tweak them individually afterward, if need be.  
