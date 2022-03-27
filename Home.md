@@ -12,8 +12,8 @@ There are incredible font editors out there, but they don't integrate well with 
 
 Quick access
 ### 1. [Quick start](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
-### 2. [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Batch-import)
-### 3. [Batch import](https://github.com/Nebukam/mkfont/wiki/Preparing-assets)
+### 2. [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Preparing-assets)
+### 3. [Batch import](https://github.com/Nebukam/mkfont/wiki/Batch-import)
 ### 4. Settings : [Family](https://github.com/Nebukam/mkfont/wiki/Family-settings) | [Glyph](https://github.com/Nebukam/mkfont/wiki/Glyph-settings)
 
 ---
