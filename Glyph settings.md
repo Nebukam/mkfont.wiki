@@ -12,9 +12,9 @@ Define which boundaries are to be used for fitting the glyph within.
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][1] | **Imported bounds** | Will use the imported bounds if they exist. Will be either the marked bounding box or the SVG viewBox, and fall back to the glyph anchors bounding box |
-| ![][2] | **Mixed bounds** | Will use the vertical dimensions of the imported bounds combined with the horizontal dimensions of the glyph bounding box. This is the default settings as it gives the most flexibility when used along `push` & `shift` values |
-| ![][3] | **Glyph bounds** | Will use the bounding box of the glyph. Most suitable when working with icon fonts  |
+| ![][bounds_glyph] | **Imported bounds** | Will use the imported bounds if they exist. Will be either the marked bounding box or the SVG viewBox, and fall back to the glyph anchors bounding box |
+| ![][bounds_import] | **Mixed bounds** | Will use the vertical dimensions of the imported bounds combined with the horizontal dimensions of the glyph bounding box. This is the default settings as it gives the most flexibility when used along `push` & `shift` values |
+| ![][bounds_mixed] | **Glyph bounds** | Will use the bounding box of the glyph. Most suitable when working with icon fonts  |
 
 ## Scaling
 There is a variety of scaling options. They give better results when the glyphs have been properly prepared beforehand and may sometime produce unexpected results.  
@@ -22,14 +22,14 @@ The scale ratio is calculated on the vertical axis only, using the value selecte
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][4] | **Baseline to Ascender** | TBD |
-| ![][5] | **Ascender to Descender** | TBD |
-| ![][6] | **Baseline to X-Height** | TBD |
-| ![][7] | **Baseline to CAP-Height** | TBD |
-| ![][8] | **Height** | TBD |
-| ![][9] | **EM** | TBD |
-| ![][10] | **Manual** | TBD |
-| ![][11] | **None** | TBD |
+| ![][scale_asc] | **Baseline to Ascender** | TBD |
+| ![][scale_spread] | **Ascender to Descender** | TBD |
+| ![][scale_x] | **Baseline to X-Height** | TBD |
+| ![][scale_cap] | **Baseline to CAP-Height** | TBD |
+| ![][scale_height] | **Height** | TBD |
+| ![][scale_em] | **EM** | TBD |
+| ![][scale_manual] | **Manual** | TBD |
+| ![][scale_none] | **None** | TBD |
 
 # Alignment & anchoring
 Define how the glyph is aligned within the font coordinates system, *after* it has been scaled.
@@ -41,34 +41,34 @@ For each axis, the glyph is first aligned toward a selected 'line', then re-anch
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][12] | **Ascender** | TBD |
-| ![][13] | **Baseline** | TBD |
-| ![][14] | **Descender** | TBD |
-| ![][15] | **Center** | TBD |
+| ![][valign_asc] | **Ascender** | TBD |
+| ![][valign_bsl] | **Baseline** | TBD |
+| ![][valign_dsc] | **Descender** | TBD |
+| ![][valign_center] | **Center** | TBD |
 
 ## Vertical anchoring
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][16] | **Bottom** | TBD |
-| ![][17] | **Center** | TBD |
-| ![][18] | **Top** | TBD |
+| ![][vanchor_bottom] | **Bottom** | TBD |
+| ![][vanchor_center] | **Center** | TBD |
+| ![][vanchor_top] | **Top** | TBD |
 
 ## Horizontal align
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][19] | **Bounds min x** | TBD |
-| ![][20] | **Bounds max x** | TBD |
-| ![][21] | **Center** | TBD |
+| ![][halign_left] | **Bounds min x** | TBD |
+| ![][halign_right] | **Bounds max x** | TBD |
+| ![][halign_center] | **Center** | TBD |
 
 ## Horizontal anchoring
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][22] | **Left** | TBD |
-| ![][23] | **Center** | TBD |
-| ![][24] | **Right** | TBD |
+| ![][hanchor_left] | **Left** | TBD |
+| ![][hanchor_center] | **Center** | TBD |
+| ![][hanchor_right] | **Right** | TBD |
 
 # Metrics tweaks
 
@@ -92,31 +92,31 @@ Whether or not to include this glyph in the final font
 
 
 
-[1]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_glyph.png
-[2]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_import.png
-[3]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_mixed.png
+[bounds_glyph]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_glyph.png
+[bounds_import]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_import.png
+[bounds_mixed]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_mixed.png
 
-[4]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_asc.png
-[5]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_spread.png
-[6]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_x.png
-[7]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_cap.png
-[8]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_height.png
-[9]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_em.png
-[10]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_manual.png
-[11]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_none.png
+[scale_asc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_asc.png
+[scale_spread]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_spread.png
+[scale_x]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_x.png
+[scale_cap]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_cap.png
+[scale_height]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_height.png
+[scale_em]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_em.png
+[scale_manual]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_manual.png
+[scale_none]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_none.png
 
-[12]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_asc.png
-[13]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_bsl.png
-[14]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_dsc.png
-[15]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_center.png
-[16]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_bottom.png
-[17]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_center.png
-[18]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_top.png
+[valign_asc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_asc.png
+[valign_bsl]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_bsl.png
+[valign_dsc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_dsc.png
+[valign_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_center.png
+[vanchor_bottom]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_bottom.png
+[vanchor_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_center.png
+[vanchor_top]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_top.png
 
-[19]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_left.png
-[20]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_right.png
-[21]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_center.png
-[22]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_left.png
-[23]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_center.png
-[24]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_right.png
+[halign_left]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_left.png
+[halign_right]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_right.png
+[halign_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_center.png
+[hanchor_left]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_left.png
+[hanchor_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_center.png
+[hanchor_right]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_right.png
 
