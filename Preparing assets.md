@@ -96,16 +96,17 @@ There are some caveats tho : **Illustrator all-caps artboards names at export**,
 
 In order to work around these caveats, MKFont batch import look for unicode hexadecimal inside the filename (thus, artboard name), formatted as `U+HEX`.    
 
-<details>
-<summary>Lowercase a example</summary>
+---
+
 Say you want to export a `lowercase a`, from the `Basic Latin` character set. Its hexadecimal value is `61`.
-If selected in MKFont, you'll notice the Unicode hex value is displayed in the glyph inspector :
-![lowercase_a_basiclatin](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/lowercase_a_basiclatin.png)
+If selected in MKFont, you'll notice the Unicode hex value is displayed in the glyph inspector :  
+![lowercase_a_basiclatin](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/lowercase_a_basiclatin.png)  
 You can click the tag in order to paste its value in the clipboard.
 
 In that case, `U+0061` will be pasted into your clipboard, in order to be used as artboard name within illustrator.  
 
-These values can also be found on [Wikipedia's unicode page](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
-</details>  
+These values can also be found on [Wikipedia's unicode page](https://en.wikipedia.org/wiki/List_of_Unicode_characters).  
+<br>  
+
 
 For more about how batch import works, and how to optimize around it, check the [Batch import]() documentation.
