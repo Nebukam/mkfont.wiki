@@ -18,18 +18,18 @@ Define which boundaries are to be used for fitting the glyph within.
 
 ## Scaling
 There is a variety of scaling options. They give better results when the glyphs have been properly prepared beforehand and may sometime produce unexpected results.  
-The scale ratio is calculated on the vertical axis only, using the value selected above.
+The scale ratio is calculated on the vertical axis only, using the value selected above (`Boundaries`) against the value selected below (`Scaling`).
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][scale_asc] | **Baseline to Ascender** | TBD |
-| ![][scale_spread] | **Ascender to Descender** | TBD |
-| ![][scale_x] | **Baseline to X-Height** | TBD |
-| ![][scale_cap] | **Baseline to CAP-Height** | TBD |
-| ![][scale_height] | **Height** | TBD |
-| ![][scale_em] | **EM** | TBD |
-| ![][scale_manual] | **Manual** | TBD |
-| ![][scale_none] | **None** | TBD |
+| ![][scale_asc] | **Baseline to Ascender** | Uses the distance between the font `Baseline` & `Ascender`. |
+| ![][scale_spread] | **Ascender to Descender** | Uses the distance between the font `Ascender` and `Descender`. Since the `Descender` is usually a negative value, its value is substracted to the `Ascender`. |
+| ![][scale_x] | **Baseline to X-Height** | Users the `X-Height` value. |
+| ![][scale_cap] | **Baseline to CAP-Height** | Uses the `CAP-height` value. |
+| ![][scale_height] | **Height** | Uses the `height` value from the font global metrics. |
+| ![][scale_em] | **EM** | Uses the `EM Size` value from the font global metrics. |
+| ![][scale_manual] | **Manual** | Uses a user-specified value for scaling. This is especially useful with icon fonts. |
+| ![][scale_none] | **None** | Uses the imported vector as-is, with no scaling applied. This isn't super useful but gives you the ability to better gauge the relationship between your working SVG scale, and how it is then scaled inside MKFont. |
 
 # Alignment & anchoring
 Define how the glyph is aligned within the font coordinates system, *after* it has been scaled.
@@ -41,42 +41,50 @@ For each axis, the glyph is first aligned toward a selected 'line', then re-anch
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][valign_asc] | **Ascender** | TBD |
-| ![][valign_bsl] | **Baseline** | TBD |
-| ![][valign_dsc] | **Descender** | TBD |
-| ![][valign_center] | **Center** | TBD |
+| ![][valign_asc] | **Ascender** | Alignement will be based on the `Ascender`, and then offset according to `vertical anchoring` value. |
+| ![][valign_bsl] | **Baseline** | Alignement will be based on the `Baseline`, and then offset according to `vertical anchoring` value. |
+| ![][valign_dsc] | **Descender** | Alignement will be based on the `Descender`, and then offset according to `vertical anchoring` value. |
+| ![][valign_center] | **Center** | Alignement will be based on the `Height` value from the font global metrics, and then offset according to `vertical anchoring` value. |
 
 ## Vertical anchoring
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][vanchor_bottom] | **Bottom** | TBD |
-| ![][vanchor_center] | **Center** | TBD |
-| ![][vanchor_top] | **Top** | TBD |
+| ![][vanchor_bottom] | **Bottom** | Aligns the bottom of the selected boundary type so it fits with the selected `vertical align` 'line' |
+| ![][vanchor_center] | **Center** | Aligns the center of the selected boundary type so it fits with the selected `vertical align` 'line' |
+| ![][vanchor_top] | **Top** | Aligns the top of the selected boundary type so it fits with the selected `vertical align` 'line' |
 
 ## Horizontal align
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][halign_left] | **Bounds min x** | TBD |
-| ![][halign_right] | **Bounds max x** | TBD |
-| ![][halign_center] | **Center** | TBD |
+| ![][halign_left] | **Bounds min x** | Alignement will be based on the `left` (x=0), and then offset according to `horizontal anchoring` value. |
+| ![][halign_right] | **Bounds max x** | Alignement will be based on the `width` from the font global metrics (or the glyph's if overriden), and then offset according to `horizontal anchoring` value. |
+| ![][halign_center] | **Center** | Alignement will be based on the `width` from the font global metrics, and then offset according to `horizontal anchoring` value. |
 
 ## Horizontal anchoring
 
 | Icon | Title | Description |
 |---|---|---|
-| ![][hanchor_left] | **Left** | TBD |
-| ![][hanchor_center] | **Center** | TBD |
-| ![][hanchor_right] | **Right** | TBD |
+| ![][hanchor_left] | **Left** | Aligns the left of the selected boundary type so it fits with the selected `horizontal align` 'line' |
+| ![][hanchor_center] | **Center** | Aligns the center of the selected boundary type so it fits with the selected `horizontal align` 'line' |
+| ![][hanchor_right] | **Right** | Aligns the right of the selected boundary type so it fits with the selected `horizontal align` 'line' |
 
 # Metrics tweaks
 
 ![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_metrics.png)
 
 ## Shift
+> Only available when `Horizontal align` is set to `left`.  
+
+Pushes the glyph to the right by the specified value, in font coordinate space.  
+**Using values between -1..1 will consider the value to be relative to the glyph size**, instead of an absolute offset. *i.e, 0.1 will be equalt to 10% of the glyph' width.*
 
 ## Push
+> Only available when `Horizontal align` is set to `left`.  
+
+Expands the width of the glyph by the specified value, from the glyph bounding box' `right` side.  
+**Using values between -1..1 will consider the value to be relative to the glyph size**, instead of an absolute offset. *i.e, 0.1 will be equalt to 10% of the glyph' width.*
 
 ## Width
 
@@ -85,11 +93,9 @@ For each axis, the glyph is first aligned toward a selected 'line', then re-anch
 # Export settings
 
 ## Export
-Whether or not to include this glyph in the final font
+Whether or not to include this glyph in the final font. Non-exported glyphs are **not** removed from the mkfont file.
 
 ![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_export.png)
-
-
 
 
 [bounds_glyph]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_glyph.png
