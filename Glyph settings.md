@@ -87,8 +87,12 @@ Expands the width of the glyph by the specified value, from the glyph bounding b
 **Using values between -1..1 will consider the value to be relative to the glyph size**, instead of an absolute offset. *i.e, 0.1 will be equalt to 10% of the glyph' width.*
 
 ## Width
+Define the width of the glyph, to be used by other rules such as `horizontal align` & `horizontal anchoring`.  
+If not overriden, uses the value from the font metrics.
 
 ## Height
+Define the height of the glyph, to be used by other rules such as `vertical align` & `vertical anchoring`.  
+If not overriden, uses the value from the font metrics.
 
 # Export settings
 
