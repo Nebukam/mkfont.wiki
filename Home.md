@@ -8,7 +8,7 @@ Designing fonts is hard -- most glyph editors require in-depth knowledge of typo
 There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead I'm used & comfortable with more general vector graphics softwares, such as Adobe Illustrator, but it's not a font editor.  
 **MKFont aims to bridge that gap**. It's very niche, has oddly specific usecases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
 
-## → [Create & export a font, step by step]()
+## → [Create & export a font, step by step](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
 
 ## Overview
 
@@ -17,6 +17,8 @@ There are incredible font editors out there, but they don't integrate well with 
 A brief overview of the UI:
 
 ### Landing Page
+
+![Landing page](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_landing.png)
 
 - **From here, you can create a new file :**
     - `New .mkfont`   
@@ -30,7 +32,13 @@ A brief overview of the UI:
 
 The font editor is made out of multiple inspectors & viewports. Its primary objective is to allow you to **browse through the entierety of Unicode characters and choose which one you want to be included in your font**. Because there is a metric tons of them, there's a bit of help to sort through them.
 
-#### 1 - Content inspector
+![Landing page](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_editor_nums.png)
+
+1 - Content inspector  
+2 - Glyph Browser  
+3 - Notable Inspectors  
+
+#### **1 - Content inspector**
 The content browser is fairly straightforward to use. Selecting an item in there will update the active glyph selection displayed in the editor's viewport.  
 There are three main categories of content :
 - **Family content**
@@ -46,16 +54,19 @@ There are three main categories of content :
     - All known `Unicode blocks`.  
     *Note that these aren't langages but character sets, often used by multiple langages.*
 
-#### 2 - Glyph Browser
+#### **2 - Glyph Browser**
 The browser is showing a selection of glyph according to the item last selected within the content inspector.  
 There's nothing special about it, expect maybe that it has a search feature you can toggle on & off.  
 
-#### 3 - Notable Inspectors
+#### **3 - Notable Inspectors**
 In the editor header you'll notice a bunch of inspector prompts. The most important one being :
 - **Family infos**  
     Change & set family infos such as its `name`, `style`, `copyright`, `metadata` etc.
 - **Family metrics**  
     This inspector is crucial to tweaking your font.  
     It allows you to change the global font `metrics` and affect how your font will render in the end. Each parameter is covered in depth in its [own section](https://github.com/Nebukam/mkfont/wiki/Family-metrics).
+
+#### **4 - Glyph Editor**
+The glyph editor is where you can do in-depth tweak to a single glyph.
 
 > **Side note on control glyphs** : Control glyphs unicodes are locked out from editing by design. They have very little value as glyph, and create lots of noise. They will be made accessible in future versions using an opt-in option; but for now they're simply ignored. As a result, Basic Latin & supplements are truncated from 0000..007F to 0020..007F and 0080..00FF to 00A0..00FF, respectively.

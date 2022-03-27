@@ -1,4 +1,4 @@
-MKFont is designed to work with carefully prepared assets.  
+MKFont is designed to work with (at least somewhat) prepared assets.  
 
 That doesn't mean they have to be prepared *for* MKFont, but having a strong, consistent workflow in your glyph creation process will make your life easier (in and out of MKFont).  
 The flexibility & non-destructiveness of MKFont relies on a single, critical assumption : **the bottom edge of the SVG viewbox (if it exists) represents the baseline of the (font) glyph, while the top edge is the ascent of the font.**.  
