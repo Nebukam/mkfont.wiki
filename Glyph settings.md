@@ -2,15 +2,26 @@ Glyph settings are the parameters that will define how the glyph will be "fitted
 It works on a non-destructive way so don't get afraid to experiment with different settings until you find the most suitable for your needs & workflow.  
 *Options are resolved roughly in their display order.*  
 
-# Main fitting methods
-The main fitting methods are a pair of setting that affect how every other parameter will react.
+---
+
+Quick access
+### - [Boundaries](#boundaries)
+### - [Scaling](#scaling)
+### - [Vertical align & anchoring](#vertical-align)
+### - [Horizontal align & anchoring](#horizontal-align)
+### - [Metric tweaks](#metrics-tweaks)
+
+---
+
+# Fitting rules
+The main fitting rules are a pair of setting that affect how every other parameter will be calculated.
 
 ![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_main.png)
 
 ## Boundaries
 Define which boundaries are to be used for fitting the glyph within.
 
-| Icon | Title | Description |
+| Icon | Name | Outcome |
 |---|---|---|
 | ![][bounds_glyph] | **Imported bounds** | Will use the imported bounds if they exist. Will be either the marked bounding box or the SVG viewBox, and fall back to the glyph anchors bounding box |
 | ![][bounds_import] | **Mixed bounds** | Will use the vertical dimensions of the imported bounds combined with the horizontal dimensions of the glyph bounding box. This is the default settings as it gives the most flexibility when used along `push` & `shift` values |
@@ -20,7 +31,7 @@ Define which boundaries are to be used for fitting the glyph within.
 There is a variety of scaling options. They give better results when the glyphs have been properly prepared beforehand and may sometime produce unexpected results.  
 The scale ratio is calculated on the vertical axis only, using the value selected above (`Boundaries`) against the value selected below (`Scaling`).
 
-| Icon | Title | Description |
+| Icon | Name | Outcome |
 |---|---|---|
 | ![][scale_asc] | **Baseline to Ascender** | Uses the distance between the font `Baseline` & `Ascender`. |
 | ![][scale_spread] | **Ascender to Descender** | Uses the distance between the font `Ascender` and `Descender`. Since the `Descender` is usually a negative value, its value is substracted to the `Ascender`. |
@@ -37,9 +48,10 @@ For each axis, the glyph is first aligned toward a selected 'line', then re-anch
 
 ![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_align.png)
 
+### Vertical
 ## Vertical align
 
-| Icon | Title | Description |
+| Icon | Name | Outcome |
 |---|---|---|
 | ![][valign_asc] | **Ascender** | Alignement will be based on the `Ascender`, and then offset according to `vertical anchoring` value. |
 | ![][valign_bsl] | **Baseline** | Alignement will be based on the `Baseline`, and then offset according to `vertical anchoring` value. |
@@ -48,15 +60,16 @@ For each axis, the glyph is first aligned toward a selected 'line', then re-anch
 
 ## Vertical anchoring
 
-| Icon | Title | Description |
+| Icon | Name | Outcome |
 |---|---|---|
 | ![][vanchor_bottom] | **Bottom** | Aligns the bottom of the selected boundary type so it fits with the selected `vertical align` 'line' |
 | ![][vanchor_center] | **Center** | Aligns the center of the selected boundary type so it fits with the selected `vertical align` 'line' |
 | ![][vanchor_top] | **Top** | Aligns the top of the selected boundary type so it fits with the selected `vertical align` 'line' |
 
+### Horizontal
 ## Horizontal align
 
-| Icon | Title | Description |
+| Icon | Name | Outcome |
 |---|---|---|
 | ![][halign_left] | **Bounds min x** | Alignement will be based on the `left` (x=0), and then offset according to `horizontal anchoring` value. |
 | ![][halign_right] | **Bounds max x** | Alignement will be based on the `width` from the font global metrics (or the glyph's if overriden), and then offset according to `horizontal anchoring` value. |
@@ -64,7 +77,7 @@ For each axis, the glyph is first aligned toward a selected 'line', then re-anch
 
 ## Horizontal anchoring
 
-| Icon | Title | Description |
+| Icon | Name | Outcome |
 |---|---|---|
 | ![][hanchor_left] | **Left** | Aligns the left of the selected boundary type so it fits with the selected `horizontal align` 'line' |
 | ![][hanchor_center] | **Center** | Aligns the center of the selected boundary type so it fits with the selected `horizontal align` 'line' |

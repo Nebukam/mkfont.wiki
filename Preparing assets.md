@@ -4,12 +4,28 @@ That doesn't mean they have to be prepared *for* MKFont, but having a strong, co
 The flexibility & non-destructiveness of MKFont relies on a single, critical assumption: **the bottom edge of the SVG viewBox (if it exists) represents the baseline of the (font) glyph, while the top edge is the ascent of the font.**.  
 This doesn't have to be true, but most of the scale & fit options rely on some consistent logic along the line of the one described above.
 
----
-1. The glyph baseline
-2. Artboard & filename for batch export  
+### Checklist :
+## - [Flattened shapes]()
+## - [Glyph baseline & boundaries]()
+## - [Artboard & filename for batch export]()
+
+<br>
+
 ---
 
-# The Glyph Baseline
+# Flattened shapes
+
+When exporting your SVGs, make sure you don't export strokes but **shapes**.  
+
+![no_bounds_modes](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/path_stroke.png)
+
+Strokes won't render in the font. However they will still be imported, to support some really specific use cases where the font is intended to be used inside other software as raw path data (such as a 3D applications); hence you need to be careful when importing content.
+
+<br>
+
+---
+
+# Glyph baseline & boundaries
 Most of the math in MKFont assume that **the baseline of a glyph can be extracted from the imported SVG data**.  
 If you intend to make an icon font with centered glyphs, ignore this page and jump to [Icon fonts](Icon fonts).
 
@@ -63,6 +79,33 @@ Unless you work on an icon font, in which case glyphs are centered within static
 
 Scaling will look rather the same no matter the selected option.
 
+
+<br>
+
+---
+
 # Artboard & file names
 
-*TBD*
+When working with Adobe Illustrator, the most efficient way is to have one artboard per glyph.  
+Having a strong name convention for these artboards is key when using the `export as` > `SVG` and `use artboard` checked.  
+
+![artboard_checkbox](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/artboard_checkbox.png)
+
+This will export each artboard to individual files using the following pattern : {filename}_{artboard-name}.svg.  
+There are some caveats tho : **Illustrator all-caps artboards names at export**, and add a numeric increment if artboards have the same name.  
+
+In order to work around these caveats, MKFont batch import look for unicode hexadecimal inside the filename (thus, artboard name), formatted as `U+HEX`.    
+
+<details>
+<summary>Lowercase a example</summary>
+Say you want to export a `lowercase a`, from the `Basic Latin` character set. Its hexadecimal value is `61`.
+If selected in MKFont, you'll notice the Unicode hex value is displayed in the glyph inspector :
+![lowercase_a_basiclatin](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/lowercase_a_basiclatin.png)
+You can click the tag in order to paste its value in the clipboard.
+
+In that case, `U+0061` will be pasted into your clipboard, in order to be used as artboard name within illustrator.  
+
+These values can also be found on [Wikipedia's unicode page](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
+</details>  
+
+For more about how batch import works, and how to optimize around it, check the [Batch import]() documentation.

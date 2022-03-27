@@ -1,6 +1,14 @@
 This page cover the step-by-step process of creating & exporting a font using MKFont.  
 It's easy and straightforward!
 
+---
+
+Quick access
+### - [From scratch](#from-scratch)
+### - [Individual glyph editing](#individual-glyph-editing)
+
+---
+
 # From scratch
 
 ### Pre-requisites

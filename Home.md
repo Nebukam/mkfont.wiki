@@ -11,9 +11,10 @@ There are incredible font editors out there, but they don't integrate well with 
 ---
 
 Quick access
-### → [Quick start](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
-### → [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Preparing-assets)
-### → Settings: [family]() | [glyph]()
+### 1. [Quick start](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
+### 2. [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Batch-import)
+### 3. [Batch import](https://github.com/Nebukam/mkfont/wiki/Preparing-assets)
+### 4. Settings : [Family](https://github.com/Nebukam/mkfont/wiki/Family-settings) | [Glyph](https://github.com/Nebukam/mkfont/wiki/Glyph-settings)
 
 ---
 
@@ -76,6 +77,7 @@ In the editor header you'll notice a bunch of inspector prompts. The most import
     It allows you to change the global font `metrics` and affect how your font will render in the end. Each parameter is covered in depth in its [own section](https://github.com/Nebukam/mkfont/wiki/Family-metrics).
 
 #### **4 - Glyph Editor**
-The glyph editor is where you can do in-depth tweak to a single glyph.
+The glyph editor is where you can do in-depth tweak to a single glyph.  
+
 
 > **Side note on control glyphs** : Control glyphs unicodes are locked out from editing by design. They have very little value as glyph, and create lots of noise. They will be made accessible in future versions using an opt-in option; but for now they're simply ignored. As a result, Basic Latin & supplements are truncated from 0000..007F to 0020..007F and 0080..00FF to 00A0..00FF, respectively.
