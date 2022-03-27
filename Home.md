@@ -8,7 +8,14 @@ Designing fonts is hard -- most glyph editors require in-depth knowledge of typo
 There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead I'm used & comfortable with more general vector graphics softwares, such as Adobe Illustrator, but it's not a font editor.  
 **MKFont aims to bridge that gap**. It's very niche, has oddly specific usecases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
 
-## → [Create & export a font, step by step](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
+---
+
+Quick access
+### → [Quick start](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
+### → [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
+### → Settings : [family]() | [glyph]()
+
+---
 
 ## Overview
 
