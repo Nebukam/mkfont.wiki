@@ -27,19 +27,19 @@ There's two main options to choose from.
 You can either start a blank .mkfont file using the `New .mkfont` button, or kickstart one directly by importing your SVG files, using the `New .mkfont from SVGs` button.  
 For the sake of the example, **start with an empty document**.
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_1.png)
+![stepbystep_1](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_1.png)
 
 ## 3 - Give your font a name *(optional)*
 Located in the editor's header is an `Infos` button. Clicking it will show the font information inspector.  
 From there you can **change your font identity & metadata**. This information will be written into the exported font.
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_infos.png)
+![stepbystep_infos](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_infos.png)
 
 ## 4 - Import SVGs
 In order to import your SVGs and assign them to specific characters within the font, click on the `SVGs` button, located in the editor's header.  
 You will be prompted with a dialog asking you to select which SVGs you want to import. Navigate to the files you wish to import and click `Open`.
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_4.png)
+![stepbystep_4](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_4.png)
 
 ## 4.1 - Tweak character rendering
 The first thing you want to do here is **play around with the transform settings** until you find the best fit for your needs.  
@@ -49,7 +49,7 @@ For an in-depth explanation of these settings, check out the [Glyph settings](Gl
 ## 4.2 - Choose Unicode association
 The second thing you'll need to do is **choose which asset is associated to which Unicode value**. Long story short, a Unicode value is an 'address' in the form of an hexadecimal value within the font; that tells the font renderer which glyph to draw based on what character is written down. For example, a lowercase 'a' unicode is '0061'. You can look at this [wikipedia article](https://en.wikipedia.org/wiki/List_of_Unicode_characters) for more infos.  
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_412.png)
+![stepbystep_412](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_412.png)
 
 Now, unless you have a strong naming convention already, it is likely that your characters are named after.. not Unicodes. It's fine for now, but ultimately it will make everything easier if your imported filenames are architectured in a way that will make unicode association automatic & painless.
 
@@ -57,13 +57,13 @@ Now, unless you have a strong naming convention already, it is likely that your 
 Now that you've imported a bunch of SVGs, you can tweak them individually.  
 In order to quickly find what glyphs are currently existing within the font, you can select the `Glyphs` item within the content browser' Family content.
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_5.png)
+![stepbystep_5](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_5.png)
 
 ## 6 - Export the font!
 There's really not much left to do by that point. Click the `Export` button located on the top left of the editor's header, and that's it!  
 Your font is ready.
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_6.png)
+![stepbystep_6](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_6.png)
 
 # Individual glyph editing
 
@@ -72,7 +72,7 @@ You have multiple options when it comes to modifying individual glyphs.
 First, find the glyph you want to edit, if it exists, or to add to your font if it isn't part of it already.  
 ## If it does not exists already : 
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/glypheader_empty.png)
+![glypheader_empty](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/glypheader_empty.png)
 
 You can:  
 1. Add it the font from importing a file
@@ -81,7 +81,7 @@ You can:
 
 ## If it does exists:
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/glypheader_exists.png)
+![glypheader_exists](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/glypheader_exists.png)
 
 You can:
 1. Update it by importing a file

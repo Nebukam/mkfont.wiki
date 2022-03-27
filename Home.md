@@ -12,7 +12,7 @@ There are incredible font editors out there, but they don't integrate well with 
 
 Quick access
 ### → [Quick start](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
-### → [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
+### → [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Preparing-assets)
 ### → Settings: [family]() | [glyph]()
 
 ---
@@ -25,7 +25,7 @@ A brief overview of the UI:
 
 ### Landing Page
 
-![Landing page](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_landing.png)
+![screenshot_landing](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_landing.png)
 
 - **From here, you can create a new file :**
     - `New .mkfont`   
@@ -39,7 +39,7 @@ A brief overview of the UI:
 
 The font editor is made out of multiple inspectors & viewports. Its primary objective is to allow you to **browse through the entirety of Unicode characters and choose which one you want to be included in your font**. Because there is a metric ton of them, there's a bit of help to sort through them.
 
-![Landing page](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_editor_nums.png)
+![screenshot_editor_nums](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_editor_nums.png)
 
 1. Content inspector  
 2. Glyph Browser  
