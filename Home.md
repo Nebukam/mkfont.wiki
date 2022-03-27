@@ -34,10 +34,12 @@ The font editor is made out of multiple inspectors & viewports. Its primary obje
 
 ![Landing page](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_editor_nums.png)
 
-1 - Content inspector  
-2 - Glyph Browser  
-3 - Notable Inspectors  
+1. Content inspector  
+2. Glyph Browser  
+3. Notable Inspectors  
+4. Glyph inspector  
 
+  
 #### **1 - Content inspector**
 The content browser is fairly straightforward to use. Selecting an item in there will update the active glyph selection displayed in the editor's viewport.  
 There are three main categories of content :
