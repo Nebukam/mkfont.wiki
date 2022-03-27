@@ -1,0 +1,59 @@
+This page cover the step-by-step process of creating & exporting a font using MKFont.  
+It's easy and straightforward!
+
+# From scratch
+
+### Pre-requisites
+- **MKFont is installed on your system.**  
+    *if not, check out the [release page](https://github.com/Nebukam/mkfont/releases) to download & install it.*
+- **A bunch of SVGs** you want to make a font out of.  
+    *if not, you can find a sample font in SVG form [here](https://github.com/Nebukam/mkfont/tree/main/assets/font-test/svgs).*  
+    *Alternatively, you can copy-paste vector data directly from your vector graphic software of choice, provided it writes SVG data into the clipboard. For example, Adobe Illustrator does.*
+
+## 1 - Open MKFont
+Launch the app.
+
+## 2 - Create a new .mkfont document
+There's two main options to choose from.  
+You can either start a blank .mkfont file using the `New .mkfont` button, or kickstart one directly by importing your SVG files, using the `New .mkfont from SVGs` button.  
+For the sake of the example, **start with an empty document**.
+
+## 3 - Give your font a name *(optional)*
+Located in the editor's header is an `Infos` button. Clicking it will show the font information inspector.  
+From there you can **change your font identity & metadata**. This information will be written into the exported font.
+
+## 4 - Import SVGs
+In order to import your SVGs and assign them to specific characters within the font, click on the `SVGs` button, located in the editor's header.  
+You will be prompted with a dialog asking you to select which SVGs you want to import. Naviguate to the files you wish to import and click `Open`.
+
+## 4.1 - Tweak character rendering
+The first thing you want to do here is **play around with the transform settings** until you find the best fit for your needs.  
+Note that **these settings will be applied to all glyph within the list**. You may tweak them individually afterward, if need be.  
+For an in-depth explanation of these settings, check out the [Glyph settings](Glyph settings) page.
+
+## 4.2 - Choose Unicode association
+The second thing you'll need to do is **choose which asset is associated to which Unicode value**. Long story short, a Unicode value is an 'address' in the form of an hexadecimal value within the font; that tells the font renderer which glyph to draw based on what character is written down. For example, a lowercase 'a' unicode is '0061'. You can look at this [wikipedia article](https://en.wikipedia.org/wiki/List_of_Unicode_characters) for more infos.  
+
+Now, unless you have a strong naming convention already, it is lilkely that your characters are named after.. not Unicodes. It's fine for now, but ultimately it will make everything easier if your imported filenames are architectured in a way that will make unicode association automatic & painless.
+
+## 5 - Tweak your font some more *(optional)*
+Now that you've imported a bunch of SVGs, you can tweak them individually.  
+In order to quickly find what glyphs are currently existing within the font, you can select the `Glyphs` item within the content browser' Family content.
+
+
+## 6 - Export the font!
+There's really not much left to do by that point. Click the `Export` button located on the top left of the editor's header, and that's it!  
+Your font is ready.
+
+# Individual glyph editing
+
+Batch import is nice, but you will most likely need to edit your glyph individually in order to nit-pick character spacing and all that.  
+You have multiple options when it comes to modifying individual glyphs.  
+First, find the glyph you want to edit, if it exists, or to add to your font if it isn't part of it already.  
+## If it does not exists already : 
+
+TOOLBAR SCREENSHOT GOES HERE
+
+## If it does exists :
+
+TOOLBAR SCREENSHOT GOES HERE

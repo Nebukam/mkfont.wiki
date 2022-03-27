@@ -8,7 +8,9 @@ Designing fonts is hard -- most glyph editors require in-depth knowledge of typo
 There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead I'm used & comfortable with more general vector graphics softwares, such as Adobe Illustrator, but it's not a font editor.  
 **MKFont aims to bridge that gap**. It's very niche, has oddly specific usecases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
 
-## Getting Started
+## → [Create & export a font, step by step]()
+
+## Overview
 
 > Most items in the app have handy informational tooltips if you hover them long enough ;)
 
@@ -55,3 +57,5 @@ In the editor header you'll notice a bunch of inspector prompts. The most import
 - **Family metrics**  
     This inspector is crucial to tweaking your font.  
     It allows you to change the global font `metrics` and affect how your font will render in the end. Each parameter is covered in depth in its [own section](https://github.com/Nebukam/mkfont/wiki/Family-metrics).
+
+> **Side note on control glyphs** : Control glyphs unicodes are locked out from editing by design. They have very little value as glyph, and create lots of noise. They will be made accessible in future versions using an opt-in option; but for now they're simply ignored. As a result, Basic Latin & supplements are truncated from 0000..007F to 0020..007F and 0080..00FF to 00A0..00FF, respectively.
