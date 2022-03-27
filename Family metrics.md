@@ -1,7 +1,8 @@
 Family metrics control global parameters inside the font.  
 
 # Metrics
-Here's a small breakdown of what name means what. The pink square represents the EM Size boundaries (it does matters vertically, not so much horizontally).
+Here is a small breakdown of what is what in the coordinate space. The pink square represents the EM Size boundaries (it does matters vertically, not so much horizontally).
+
 
 ## Resolution
 
@@ -55,7 +56,7 @@ The `width` represents the default width of a glyph within the font.
 Unlike other metrics, this one can affect a lot of things at the same time, as multiple glyph parameters rely on it, i.e `horizontal align` & `horizontal anchoring`, as well as being the reference value when `Monospace` is set to true.
 
 ### **Monospace**
-When enabled, every glyph width is overwritten by the `width` value (don't worry, you won't loose individual values)
+When enabled, every glyph width is overwritten by the `width` value (don't worry, you won't loose individual values), effectively making every glyph the same width.
 
 ## Glyph boundaries
 
