@@ -33,6 +33,8 @@ For the sake of the example, **start with an empty document**.
 Located in the editor's header is an `Infos` button. Clicking it will show the font information inspector.  
 From there you can **change your font identity & metadata**. This information will be written into the exported font.
 
+![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_infos.png)
+
 ## 4 - Import SVGs
 In order to import your SVGs and assign them to specific characters within the font, click on the `SVGs` button, located in the editor's header.  
 You will be prompted with a dialog asking you to select which SVGs you want to import. Naviguate to the files you wish to import and click `Open`.
