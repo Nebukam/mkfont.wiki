@@ -5,9 +5,9 @@ The flexibility & non-destructiveness of MKFont relies on a single, critical ass
 This doesn't have to be true, but most of the scale & fit options rely on some consistent logic along the line of the one described above.
 
 ### Checklist :
-## - [Flattened shapes]()
-## - [Glyph baseline & boundaries]()
-## - [Artboard & filename for batch export]()
+## - [Flattened shapes](#flattened-shapes)
+## - [Glyph baseline & boundaries](#glyph-baseline--boundaries)
+## - [Artboard & filename for batch export](#artboard--file-names)
 
 <br>
 
@@ -19,7 +19,7 @@ When exporting your SVGs, make sure you don't export strokes but **shapes**.
 
 ![no_bounds_modes](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/path_stroke.png)
 
-Strokes won't render in the font. However they will still be imported, to support some really specific use cases where the font is intended to be used inside other software as raw path data (such as a 3D applications); hence you need to be careful when importing content.
+Strokes won't render in the font. *However they will still be imported, to support some really specific use cases where the font is intended to be used inside other software as raw path data (such as a 3D applications); hence you need to be careful when importing content.*
 
 <br>
 
