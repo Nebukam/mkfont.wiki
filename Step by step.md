@@ -37,7 +37,7 @@ From there you can **change your font identity & metadata**. This information wi
 
 ## 4 - Import SVGs
 In order to import your SVGs and assign them to specific characters within the font, click on the `SVGs` button, located in the editor's header.  
-You will be prompted with a dialog asking you to select which SVGs you want to import. Naviguate to the files you wish to import and click `Open`.
+You will be prompted with a dialog asking you to select which SVGs you want to import. Navigate to the files you wish to import and click `Open`.
 
 ![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_4.png)
 
@@ -51,7 +51,7 @@ The second thing you'll need to do is **choose which asset is associated to whic
 
 ![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_412.png)
 
-Now, unless you have a strong naming convention already, it is lilkely that your characters are named after.. not Unicodes. It's fine for now, but ultimately it will make everything easier if your imported filenames are architectured in a way that will make unicode association automatic & painless.
+Now, unless you have a strong naming convention already, it is likely that your characters are named after.. not Unicodes. It's fine for now, but ultimately it will make everything easier if your imported filenames are architectured in a way that will make unicode association automatic & painless.
 
 ## 5 - Tweak your font some more *(optional)*
 Now that you've imported a bunch of SVGs, you can tweak them individually.  
@@ -67,13 +67,25 @@ Your font is ready.
 
 # Individual glyph editing
 
-Batch import is nice, but you will most likely need to edit your glyph individually in order to nit-pick character spacing and all that.  
+Batch import is nice, but you will most likely need to edit your glyph individually to nit-pick character spacing and all that.  
 You have multiple options when it comes to modifying individual glyphs.  
 First, find the glyph you want to edit, if it exists, or to add to your font if it isn't part of it already.  
 ## If it does not exists already : 
 
-TOOLBAR SCREENSHOT GOES HERE
+![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/glypheader_empty.png)
 
-## If it does exists :
+You can:  
+1. Add it the font from importing a file
+2. Add it to the font from importing the clipboard content
+3. Create an empty glyph.
 
-TOOLBAR SCREENSHOT GOES HERE
+## If it does exists:
+
+![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/glypheader_exists.png)
+
+You can:
+1. Update it by importing a file
+2. Update it by importing the clipboard content
+3. Empty its content
+4. Copy its content to the clipboard
+5. Delete it from the font entirely

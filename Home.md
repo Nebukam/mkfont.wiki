@@ -5,15 +5,15 @@ MKFont however, is **not a glyph editor**, in the sense that you cannot create v
 
 ## Why?
 Designing fonts is hard -- most glyph editors require in-depth knowledge of typography and often have rather intimidating and intricate toolsets.  
-There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead I'm used & comfortable with more general vector graphics softwares, such as Adobe Illustrator, but it's not a font editor.  
-**MKFont aims to bridge that gap**. It's very niche, has oddly specific usecases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
+There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead, I'm used to & comfortable with more general vector graphics software, such as Adobe Illustrator, but it's not a font editor.  
+**MKFont aims to bridge that gap**. It's very niche, has oddly specific use cases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
 
 ---
 
 Quick access
 ### → [Quick start](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
 ### → [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Step-by-step)
-### → Settings : [family]() | [glyph]()
+### → Settings: [family]() | [glyph]()
 
 ---
 
@@ -37,7 +37,7 @@ A brief overview of the UI:
 
 ### Font Editor
 
-The font editor is made out of multiple inspectors & viewports. Its primary objective is to allow you to **browse through the entierety of Unicode characters and choose which one you want to be included in your font**. Because there is a metric tons of them, there's a bit of help to sort through them.
+The font editor is made out of multiple inspectors & viewports. Its primary objective is to allow you to **browse through the entirety of Unicode characters and choose which one you want to be included in your font**. Because there is a metric ton of them, there's a bit of help to sort through them.
 
 ![Landing page](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/screenshot_editor_nums.png)
 
@@ -48,8 +48,8 @@ The font editor is made out of multiple inspectors & viewports. Its primary obje
 
   
 #### **1 - Content inspector**
-The content browser is fairly straightforward to use. Selecting an item in there will update the active glyph selection displayed in the editor's viewport.  
-There are three main categories of content :
+The content browser is straightforward to use. Selecting an item in there will update the active glyph selection displayed in the editor's viewport.  
+There are three main categories of content:
 - **Family content**
     - `Glyphs` : all the glyphs that currently exist in your font.
     - `Ligatures` : all the ligatures that currently exist in your font.
@@ -61,7 +61,7 @@ There are three main categories of content :
     *Not all unicode glyphs are categorized, only around 34000 are.*
 - **Unicode blocks**
     - All known `Unicode blocks`.  
-    *Note that these aren't langages but character sets, often used by multiple langages.*
+    *Note that these aren't languages but character sets, often used by multiple languages.*
 
 #### **2 - Glyph Browser**
 The browser is showing a selection of glyph according to the item last selected within the content inspector.  
