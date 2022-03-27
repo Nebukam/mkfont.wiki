@@ -27,7 +27,7 @@ There's two main options to choose from.
 You can either start a blank .mkfont file using the `New .mkfont` button, or kickstart one directly by importing your SVG files, using the `New .mkfont from SVGs` button.  
 For the sake of the example, **start with an empty document**.
 
-![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_2.png)
+![Illustrator marked bounds](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_1.png)
 
 ## 3 - Give your font a name *(optional)*
 Located in the editor's header is an `Infos` button. Clicking it will show the font information inspector.  
