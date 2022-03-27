@@ -4,8 +4,8 @@ It's easy and straightforward!
 ---
 
 Quick access
-### - [From scratch](#from-scratch)
-### - [Individual glyph editing](#individual-glyph-editing)
+- [From scratch](#from-scratch)
+- [Individual glyph editing](#individual-glyph-editing)
 
 ---
 

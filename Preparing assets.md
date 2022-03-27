@@ -5,9 +5,9 @@ The flexibility & non-destructiveness of MKFont relies on a single, critical ass
 This doesn't have to be true, but most of the scale & fit options rely on some consistent logic along the line of the one described above.
 
 ### Checklist :
-## - [Flattened shapes](#flattened-shapes)
-## - [Glyph baseline & boundaries](#glyph-baseline--boundaries)
-## - [Artboard & filename for batch export](#artboard--file-names)
+- [Flattened shapes](#flattened-shapes)
+- [Glyph baseline & boundaries](#glyph-baseline--boundaries)
+- [Artboard & filename for batch export](#artboard--file-names)
 
 <br>
 

@@ -5,11 +5,11 @@ It works on a non-destructive way so don't get afraid to experiment with differe
 ---
 
 Quick access
-### - [Boundaries](#boundaries)
-### - [Scaling](#scaling)
-### - [Vertical align & anchoring](#vertical-align)
-### - [Horizontal align & anchoring](#horizontal-align)
-### - [Metric tweaks](#metrics-tweaks)
+- [Boundaries](#boundaries)
+- [Scaling](#scaling)
+- [Vertical align & anchoring](#vertical-align)
+- [Horizontal align & anchoring](#horizontal-align)
+- [Metric tweaks](#metrics-tweaks)
 
 ---
 

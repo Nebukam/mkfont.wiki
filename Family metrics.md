@@ -3,17 +3,17 @@ Family metrics control global parameters inside the font.
 ---
 
 Quick access
-### - [Resolution](#resolution)
-### - [EM Size](#em-size)
-### - [Baseline](#baseline)
-### - [Ascender](#ascender)
-### - [Descender](#descender)
-### - [X height](#x-height)
-### - [CAP height](#cap-height)
-### - [Height](#height)
-### - [Width](#width)
-### - [Shift](#shift)
-### - [Push](#push)
+- [Resolution](#resolution)
+- [EM Size](#em-size)
+- [Baseline](#baseline)
+- [Ascender](#ascender)
+- [Descender](#descender)
+- [X height](#x-height)
+- [CAP height](#cap-height)
+- [Height](#height)
+- [Width](#width)
+- [Shift](#shift)
+- [Push](#push)
 
 ---
 
