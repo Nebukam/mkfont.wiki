@@ -10,6 +10,15 @@ It's easy and straightforward!
     *if not, you can find a sample font in SVG form [here](https://github.com/Nebukam/mkfont/tree/main/assets/font-test/svgs).*  
     *Alternatively, you can copy-paste vector data directly from your vector graphic software of choice, provided it writes SVG data into the clipboard. For example, Adobe Illustrator does.*
 
+1. [Open the app](#1---open-mkfont)
+1. [Create a new document](#2---create-a-new-mkfont-document)
+    1. [Give your font a name](#3---give-your-font-a-name-optional)
+1. [Import SVGs](#4---import-svgs)
+    1. [Tweak character rendering](#41---tweak-character-rendering)
+    1. [Choose Unicode association](#42---choose-unicode-association)
+1. [Tweak your font](#5---tweak-your-font-some-more-optional)
+1. [Export the font](#6---export-the-font)
+
 ## 1 - Open MKFont
 Launch the app.
 
