@@ -20,6 +20,7 @@ Quick access
 # Metrics
 Here is a small breakdown of what is what in the coordinate space. The pink square represents the EM Size boundaries (it does matters vertically, not so much horizontally).
 
+![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/metrics.png)
 
 ## Resolution
 
