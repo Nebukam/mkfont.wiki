@@ -16,6 +16,7 @@ This means you can search for things like `circle`, `square`, `domino`, `round`,
 This is especially useful if you're looking to include iconic characters within a font but want to retain as much of the Unicode semantic as possible (i.e, controller icons).  
 Most of the 'useful' text & titles can be selected & copy-pasted within the app.
 
+<p align="center" width="100%"><img width="100%" src="https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/searchey.gif"></p> 
 
 ## Search modifiers
 ### - Decomposition
