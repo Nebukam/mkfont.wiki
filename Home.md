@@ -3,11 +3,6 @@ Long story short, **MKFont is an app that takes a bunch of vector graphics files
 Once imported, you have tight controls over font metrics, how glyphs are placed, scaled, etc.  
 MKFont however, is **not a glyph editor**, in the sense that you cannot create vector graphics inside the app. It only works with imported files.
 
-## Why?
-Designing fonts is hard -- most glyph editors require in-depth knowledge of typography and often have rather intimidating and intricate toolsets.  
-There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead, I'm used to & comfortable with more general vector graphics software, such as Adobe Illustrator, but it's not a font editor.  
-**MKFont aims to bridge that gap**. It's very niche, has oddly specific use cases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
-
 ---
 
 Quick access
@@ -18,6 +13,12 @@ Quick access
  - [Tips](https://github.com/Nebukam/mkfont/wiki/Tips)
 
 ---
+
+## Why?
+Designing fonts is hard -- most glyph editors require in-depth knowledge of typography and often have rather intimidating and intricate toolsets.  
+There are incredible font editors out there, but they don't integrate well with my (gamedev) tools & worflows. Instead, I'm used to & comfortable with more general vector graphics software, such as Adobe Illustrator, but it's not a font editor.  
+**MKFont aims to bridge that gap**. It's very niche, has oddly specific use cases, and is an heresy to academic type designers. But if you're still reading this, you might have found a new companion!
+
 
 ## Overview
 
