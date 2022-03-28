@@ -15,6 +15,7 @@ Quick access
  - [Preparing assets](https://github.com/Nebukam/mkfont/wiki/Preparing-assets)
  - [Batch import](https://github.com/Nebukam/mkfont/wiki/Batch-import)
  - Settings : [Family](https://github.com/Nebukam/mkfont/wiki/Family-settings) | [Glyph](https://github.com/Nebukam/mkfont/wiki/Glyph-settings)
+ - [Tips](https://github.com/Nebukam/mkfont/wiki/Tips)
 
 ---
 
