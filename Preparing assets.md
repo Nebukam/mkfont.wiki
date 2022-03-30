@@ -21,6 +21,8 @@ When exporting your SVGs, make sure you don't export strokes but **shapes**.
 
 Strokes won't render in the font. *However they will still be imported, to support some really specific use cases where the font is intended to be used inside other software as raw path data (such as a 3D applications); hence you need to be careful when importing content.*
 
+> Note that depending on what kind of stroke you use, Illustrator flattens some of it at export without you having to expand the objects. Hence, if you're using something other than the default strokes, give it a try as-is, you might get lucky.
+
 <br>
 
 ---

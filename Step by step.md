@@ -54,7 +54,7 @@ You will be prompted with a dialog asking you to select which SVGs you want to i
 ## 4.1 - Tweak character rendering
 The first thing you want to do here is **play around with the transform settings** until you find the best fit for your needs.  
 Note that **these settings will be applied to all glyph within the list**. You may tweak them individually afterward, if need be.  
-For an in-depth explanation of these settings, check out the [Glyph settings](Glyph settings) page.
+For an in-depth explanation of these settings, check out the [Glyph settings](https://github.com/Nebukam/mkfont/wiki/Glyph-settings) page, and how to go about [preparing assets](https://github.com/Nebukam/mkfont/wiki/Preparing-assets).
 
 ## 4.2 - Choose Unicode association
 The second thing you'll need to do is **choose which asset is associated to which Unicode value**. Long story short, a Unicode value is an 'address' in the form of an hexadecimal value within the font; that tells the font renderer which glyph to draw based on what character is written down. For example, a lowercase 'a' unicode is '0061'. You can look at this [wikipedia article](https://en.wikipedia.org/wiki/List_of_Unicode_characters) for more infos.  
