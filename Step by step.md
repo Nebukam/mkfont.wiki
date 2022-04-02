@@ -65,7 +65,7 @@ Now, unless you have a strong naming convention already, it is likely that your 
 
 ## 5 - Tweak your font some more *(optional)*
 Now that you've imported a bunch of SVGs, you can tweak them individually.  
-In order to quickly find what glyphs are currently existing within the font, you can select the `Glyphs` item within the content browser' Family content.
+In order to quickly find what glyphs are currently existing within the font, you can select the `Glyphs` item under the content browser' `Quick access` category.
 
 ![stepbystep_5](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/stepbystep_5.png)
 

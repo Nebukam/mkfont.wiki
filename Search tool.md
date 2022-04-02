@@ -1,6 +1,6 @@
 At the top of the Glyph browser is a small search bar -- it's actually much more useful that its looks.  
 
-> In order to search through all known & indexed glyphs, make sure to select `Family content` > `All` within the content inspector.
+> In order to search through all known & indexed glyphs, make sure to select `Quick access` > `All glyphs` within the content inspector.
 
 ## Search terms
 Search terms can be either or both :

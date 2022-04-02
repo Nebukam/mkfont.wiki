@@ -30,6 +30,6 @@ When working with third parties such as TextMeshPro in Unity *which allows to cr
 There are two button located at the top right of the glyph browser that do exactly that.  
 They copy a list of either the unicode character, or its hexadecimal value into the clipboard.  The source of the list is whatever is currently being displayed in the browser, **accounting for the search criteria**.  
 
-> If you want to export a list of all the glyph currently in your font, simply naviguate to the `Family content` > `Glyphs` group, and use either of the actions. The clipboard now contains a list of characters or code separated by a new line (\n) !
+> If you want to export a list of all the glyph currently in your font, simply naviguate to the `Quick access` > `Glyphs` group, and use either of the actions. The clipboard now contains a list of characters or code separated by a new line (\n) !
 
 
