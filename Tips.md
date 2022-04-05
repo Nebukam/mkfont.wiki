@@ -5,7 +5,7 @@ Have a look at the [Search tool](https://github.com/Nebukam/mkfont/wiki/Search-t
 
 ## Bookmarking glyphs for later
 
-![copypaste](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/bookmark.png)
+![copypaste](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/bookmark.png)
 
 While there is no "bookmark" function just yet for you to quickly retrieve glyphs & specific unicodes, you can create an empty glyph using the "empty data" button.  
 This will make it easy to retrieve later on as it is now considered "part of your font" (even tho it will be an empty glyph).  
@@ -15,7 +15,7 @@ This will make it easy to retrieve later on as it is now considered "part of you
 
 ## Copying glyphs
 
-![copypaste](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/copypaste.png)
+![copypaste](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/copypaste.png)
 
 When using the `Copy to clipboard` action on top of the glyph inspector, it writes an SVG object into the clipboard.  
 That SVG also contains some metadata specific to MKFont, meaning :
@@ -24,7 +24,7 @@ That SVG also contains some metadata specific to MKFont, meaning :
 
 ## Exporting a list of unicodes
 
-![uniexport](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/uniexport.png)
+![uniexport](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/uniexport.png)
 
 When working with third parties such as TextMeshPro in Unity *which allows to create atlases from specific set of characters*, or simply attempting to automating processes, it can come in handy to get a list of the characters you're working with.  
 There are two button located at the top right of the glyph browser that do exactly that.  

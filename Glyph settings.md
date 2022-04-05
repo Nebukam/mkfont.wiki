@@ -16,7 +16,7 @@ Quick access
 # Fitting rules
 The main fitting rules are a pair of setting that affect how every other parameter will be calculated.
 
-![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_main.png)
+![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/inspector_glyph_main.png)
 
 ## Boundaries
 Define which boundaries are to be used for fitting the glyph within.
@@ -46,7 +46,7 @@ The scale ratio is calculated on the vertical axis only, using the value selecte
 Define how the glyph is aligned within the font coordinates system, *after* it has been scaled.
 For each axis, the glyph is first aligned toward a selected 'line', then re-anchored in its local space.  
 
-![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_align.png)
+![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/inspector_glyph_align.png)
 
 ### Vertical
 ## Vertical align
@@ -85,7 +85,7 @@ For each axis, the glyph is first aligned toward a selected 'line', then re-anch
 
 # Metrics tweaks
 
-![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_metrics.png)
+![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/inspector_glyph_metrics.png)
 
 ## Shift
 > Only available when `Horizontal align` is set to `left`.  
@@ -112,34 +112,34 @@ If not overriden, uses the value from the font metrics.
 ## Export
 Whether or not to include this glyph in the final font. Non-exported glyphs are **not** removed from the mkfont file.
 
-![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/inspector_glyph_export.png)
+![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/inspector_glyph_export.png)
 
 
-[bounds_glyph]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_glyph.png
-[bounds_import]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_import.png
-[bounds_mixed]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/bounds_mixed.png
+[bounds_glyph]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/bounds_glyph.png
+[bounds_import]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/bounds_import.png
+[bounds_mixed]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/bounds_mixed.png
 
-[scale_asc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_asc.png
-[scale_spread]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_spread.png
-[scale_x]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_x.png
-[scale_cap]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_cap.png
-[scale_height]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_height.png
-[scale_em]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_em.png
-[scale_manual]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_manual.png
-[scale_none]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/scale_none.png
+[scale_asc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_asc.png
+[scale_spread]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_spread.png
+[scale_x]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_x.png
+[scale_cap]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_cap.png
+[scale_height]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_height.png
+[scale_em]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_em.png
+[scale_manual]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_manual.png
+[scale_none]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/scale_none.png
 
-[valign_asc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_asc.png
-[valign_bsl]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_bsl.png
-[valign_dsc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_dsc.png
-[valign_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/valign_center.png
-[vanchor_bottom]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_bottom.png
-[vanchor_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_center.png
-[vanchor_top]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/vanchor_top.png
+[valign_asc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/valign_asc.png
+[valign_bsl]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/valign_bsl.png
+[valign_dsc]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/valign_dsc.png
+[valign_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/valign_center.png
+[vanchor_bottom]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/vanchor_bottom.png
+[vanchor_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/vanchor_center.png
+[vanchor_top]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/vanchor_top.png
 
-[halign_left]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_left.png
-[halign_right]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_right.png
-[halign_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/halign_center.png
-[hanchor_left]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_left.png
-[hanchor_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_center.png
-[hanchor_right]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/icons/hanchor_right.png
+[halign_left]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/halign_left.png
+[halign_right]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/halign_right.png
+[halign_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/halign_center.png
+[hanchor_left]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/hanchor_left.png
+[hanchor_center]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/hanchor_center.png
+[hanchor_right]: https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/icons/hanchor_right.png
 

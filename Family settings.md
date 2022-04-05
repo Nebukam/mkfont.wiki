@@ -1,7 +1,7 @@
 Family settings are general informations added to the TTF when exported.  
 Replace the defaults !
 
-![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets/docs/font_infos.png)
+![Inspector metrics](https://raw.githubusercontent.com/Nebukam/mkfont/main/assets-dev/docs/font_infos.png)
 
 ## Definition
 
